@@ -1,7 +1,7 @@
-# Welcome to the ELkin Lab Github!
+## Welcome to the Elkin Lab Github!
 
 We are an experimental and computational organic chemistry research group at MIT.
 
-## Projects
+### Projects
 
 - Coming soon!
