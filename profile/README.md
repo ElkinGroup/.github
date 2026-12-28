@@ -6,7 +6,7 @@ Website: [elkinlab.com](https://elkinlab.com/)
 
 ### Software
 
-**[Shift Happens](https://github.com/ElkinGroup/Shift-Happens)**: a desktop app for automatic structure elucidation of crude reaction mixtures from NMR spectra and LC-MS runs. [Download the latest release](https://github.com/ElkinGroup/Shift-Happens/releases/latest).
+**[Shift Happens](https://github.com/ElkinGroup/Shift-Happens)**: a desktop app for automatic structure elucidation of crude reaction mixtures from NMR spectra and LC-MS runs. [Paper](https://doi.org/10.26434/chemrxiv.15014964/v1). [Download the latest release](https://github.com/ElkinGroup/Shift-Happens/releases/latest).
 
 **[ShEPhERD-score](https://github.com/coleygroup/shepherd-score)**: an open-source package for 3D molecular alignment and virtual screening, developed with the Coley group. [Paper](https://arxiv.org/abs/2611.25076).
 
